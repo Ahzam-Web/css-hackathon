@@ -1,0 +1,7 @@
+@media only screen and (max-width: 992px){
+    #social-links-nav{
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: space-evenly !important;
+    }
+}
