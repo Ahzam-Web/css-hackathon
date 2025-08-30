@@ -12,7 +12,7 @@ body{
 
 .bottom-footer p{
     color: grey;
-    padding: 8% 4%;
+    padding: 2% 4%;
     font-size: 16px;
 }
 
@@ -217,4 +217,29 @@ body{
 .number-figure{
     font-family: 'Roboto';
     font-size: 45px;
+}
+
+#about-1-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-welcome-content {
+    color: #858585 !important;
+}
+
+#about-welcome-heading{
+    text-transform: uppercase !important;
+    color: #ff7144 !important;
+    letter-spacing: 3px !important;
+    font-size: 15px !important;
+}
+
+
+#view-all-authors-btn{
+    border: none !important;
+    outline: none !important;
+    background-color: #96aac0 !important;
+    color: white !important;
 }
